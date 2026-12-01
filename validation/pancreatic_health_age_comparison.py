@@ -1,4 +1,4 @@
-"""Compare pancreatic cell-type proportions by donor disease status and age.
+"""Compare pancreatic islet endocrine-cell proportions by disease status and age.
 
 The script joins Anatomogram single-cell instances to dataset metadata and the
 health-status mapping. Cell proportions are computed from the selected cell
@@ -10,7 +10,7 @@ Example:
     --cell-instances anatomogram-data/anatomogram-sc-transcriptomics-cell-instances.csv.gz \\
     --metadata anatomogram-data/anatomogram-sc-transcriptomics-dataset-metadata.csv \\
     --health-status anatomogram-data/anatomogram-health-status-output.json \\
-    --output-dir validation/pancreatic_comparison_output
+    --output-dir validation/pancreatic-comparison-output
 
 Requires matplotlib. Default study and annotation tool reproduce the supplied
 pancreatic plot (E-MTAB-5061, Azimuth).
@@ -22,25 +22,37 @@ import argparse
 import csv
 import gzip
 import json
+from statistics import median
 from collections import defaultdict
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
+plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none"})
+
 
 STUDY_ID_DEFAULT = "E-MTAB-5061"
 TOOL_DEFAULT = "azimuth"
-CELL_TYPES = ("beta", "alpha", "acinar")
+CELL_TYPES = ("beta", "alpha", "gamma", "delta", "epsilon")
+CELL_TITLES = {
+    "beta": "β cells", "alpha": "α cells", "gamma": "γ (PP) cells",
+    "delta": "δ cells", "epsilon": "ε cells",
+}
+PANEL_LIMITS = {
+    "beta": (25, 5), "alpha": (80, 20), "gamma": (30, 5),
+    "delta": (12, 3), "epsilon": (1.2, 0.2),
+}
 HEALTHY_LABEL = "healthy"
 DISEASE_LABELS = {
     "healthy": "Healthy",
-    "type ii diabetes mellitus": "Type II diabetes",
+    "type ii diabetes mellitus": "Type 2 diabetes",
 }
 COLORS = {
     "healthy": "#237780",
     "type ii diabetes mellitus": "#c76236",
 }
+MARKERS = {"healthy": "o", "type ii diabetes mellitus": "^"}
 DARK = "#202a2e"
 TEXT = "#36474f"
 GRID = "#d9e1e5"
@@ -131,11 +143,9 @@ def collect_donor_proportions(
 
 
 def save_donor_table(rows: list[dict], path: Path) -> None:
-    fields = [
-        "dataset_id", "donor_id", "disease", "age_years", "n_cells",
-        "beta_count", "beta_percent", "alpha_count", "alpha_percent",
-        "acinar_count", "acinar_percent",
-    ]
+    fields = ["dataset_id", "donor_id", "disease", "age_years", "n_cells"]
+    fields += [column for cell_type in CELL_TYPES
+               for column in (f"{cell_type}_count", f"{cell_type}_percent")]
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
@@ -166,70 +176,89 @@ def save_age_ranges(rows: list[dict], path: Path) -> None:
 
 def legend_handles() -> list[Line2D]:
     handles = [
-        Line2D([0], [0], marker="o", linestyle="", markersize=7,
+        Line2D([0], [0], marker=MARKERS[group], linestyle="", markersize=7,
                markerfacecolor=COLORS[group], markeredgecolor="none",
                label=label)
         for group, label in DISEASE_LABELS.items()
     ]
-    handles.append(Line2D([0], [0], marker="D", linestyle="", markersize=7,
-                          markerfacecolor=DARK, markeredgecolor="none",
-                          label="Group mean"))
+    handles.append(Line2D([0], [0], marker="_", linestyle="", markersize=14,
+                          markerfacecolor=DARK, markeredgecolor=DARK,
+                          label="Group median"))
     return handles
 
 
-def plot_by_disease(rows: list[dict], output: Path, tool: str) -> None:
-    panel_config = {
-        "beta": ("A  Islet of Langerhans  |  beta", (0, 25), range(0, 26, 5)),
-        "alpha": ("B  Islet of Langerhans  |  alpha", (0, 80), range(0, 81, 20)),
-        "acinar": ("C  Pancreatic acinus  |  acinar", (-1.5, 45), range(0, 41, 10)),
-    }
-    fig, axes = plt.subplots(1, 3, figsize=(15.2, 6.5))
-    groups = ("healthy", "type ii diabetes mellitus")
+def _style_axis(ax) -> None:
+    ax.grid(axis="y", color=GRID, linewidth=0.75)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.spines["left"].set_color("#aab8be")
+    ax.spines["bottom"].set_color("#aab8be")
+    ax.tick_params(colors=TEXT, labelsize=9, length=0, pad=6)
 
-    for ax, cell_type in zip(axes, CELL_TYPES):
-        title, ylim, yticks = panel_config[cell_type]
+
+def _save_figure(fig, output: Path) -> None:
+    """Save publication-friendly raster and vector versions from one figure."""
+    output.parent.mkdir(parents=True, exist_ok=True)
+    base = output.with_suffix("")
+    fig.savefig(base.with_suffix(".png"), dpi=600, bbox_inches="tight", facecolor="white")
+    fig.savefig(base.with_suffix(".pdf"), bbox_inches="tight", facecolor="white")
+    fig.savefig(base.with_suffix(".svg"), bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
+def plot_by_disease(rows: list[dict], output: Path, tool: str) -> None:
+    fig = plt.figure(figsize=(10.5, 6.9))
+    grid = fig.add_gridspec(2, 6, left=.075, right=.99, top=.81, bottom=.15,
+                            wspace=.42, hspace=.55)
+    slots = [(0, 0, 2), (0, 2, 4), (0, 4, 6), (1, 1, 3), (1, 3, 5)]
+    axes = [fig.add_subplot(grid[row, start:end]) for row, start, end in slots]
+    groups = ("healthy", "type ii diabetes mellitus")
+    offsets = (-0.12, -0.06, 0.0, 0.06, 0.12)
+
+    for panel_index, (ax, cell_type) in enumerate(zip(axes, CELL_TYPES)):
         for x, group in enumerate(groups):
             points = [row for row in rows if row["disease"] == group]
             values = [row[f"{cell_type}_percent"] for row in points]
+            for point_index, (row, value) in enumerate(zip(points, values)):
+                jitter = offsets[point_index % len(offsets)]
+                ax.scatter(x + jitter, value, s=42, color=COLORS[group],
+                           marker=MARKERS[group], edgecolors="white", linewidth=0.65, zorder=4)
             if values:
-                # Keep all donors centered on their disease group, as in the
-                # supplied reference figure. Each marker remains one donor.
-                x_positions = [x] * len(values)
-                ax.scatter(x_positions, values, s=48, color=COLORS[group],
-                           edgecolors="none", zorder=3)
-                ax.scatter(x, sum(values) / len(values), marker="D", s=82,
-                           color=DARK, edgecolors="none", zorder=4)
-                for row, value, point_x in zip(points, values, x_positions):
-                    if (cell_type == "beta" and row["donor_id"].upper() == "T2D4") or (
-                        cell_type == "acinar" and row["donor_id"].upper() == "H3"
-                    ):
-                        ax.annotate(row["donor_id"], (point_x, value), xytext=(6, 7),
-                                    textcoords="offset points", fontsize=10,
-                                    fontweight="bold", color="#333333")
-        ax.set_title(title, loc="left", fontsize=13, fontweight="bold", color=DARK, pad=14)
-        ax.set_xlim(-0.45, 1.45)
-        ax.set_ylim(*ylim)
-        ax.set_yticks(list(yticks))
-        ax.set_xticks([0, 1], ["Healthy", "Type II diabetes"])
-        ax.set_ylabel("Cells in donor dataset (%)", fontsize=11, color=TEXT)
-        ax.grid(axis="y", color=GRID, linewidth=0.8)
-        ax.set_axisbelow(True)
-        ax.spines["top"].set_visible(False)
-        ax.spines["right"].set_visible(False)
-        ax.spines["left"].set_color("#aab8be")
-        ax.spines["bottom"].set_color("#aab8be")
-        ax.tick_params(colors=TEXT, labelsize=10, length=0, pad=7)
+                ax.hlines(median(values), x - 0.19, x + 0.19, color=DARK,
+                          linewidth=2.0, zorder=2)
 
-    fig.suptitle("Pancreatic FTU-associated cell types across EBI donors",
-                 fontsize=18, fontweight="bold", color="#1d3039", y=0.98)
-    fig.legend(handles=legend_handles(), loc="upper center", bbox_to_anchor=(0.5, 0.91),
-               ncol=3, frameon=False, fontsize=11, handletextpad=0.6, columnspacing=1.8)
-    fig.text(0.105, 0.055,
-             "Each point is one donor. Percentages use all cells in that donor's pancreas dataset as the denominator.",
-             fontsize=10.5, color=TEXT)
-    fig.subplots_adjust(left=0.075, right=0.985, top=0.77, bottom=0.19, wspace=0.31)
-    fig.savefig(output, dpi=300, bbox_inches="tight", facecolor="white")
-    plt.close(fig)
+        medians = {}
+        for group in groups:
+            values = [row[f"{cell_type}_percent"] for row in rows if row["disease"] == group]
+            medians[group] = median(values)
+        difference = medians[groups[1]] - medians[groups[0]]
+        ax.text(0.5, 0.97, f"Median difference: {difference:+.1f} percentage points",
+                transform=ax.transAxes, ha="center", va="top", fontsize=7.3, color=TEXT)
+        ax.set_title(f"{chr(65 + panel_index)}  {CELL_TITLES[cell_type]}",
+                     loc="left", fontsize=10, fontweight="bold", color=DARK, pad=7)
+        ax.set_xlim(-0.4, 1.4)
+        ymax, ystep = PANEL_LIMITS[cell_type]
+        # Small negative padding keeps exact-zero observations clear of the bottom spine.
+        ax.set_ylim(-0.06 * ymax, ymax)
+        ax.set_yticks([i * ystep for i in range(round(ymax / ystep) + 1)])
+        n_healthy = sum(row["disease"] == groups[0] for row in rows)
+        n_diabetes = sum(row["disease"] == groups[1] for row in rows)
+        ax.set_xticks([0, 1], [f"Healthy\n(n={n_healthy})", f"T2D\n(n={n_diabetes})"])
+        if panel_index in (0, 3):
+            ax.set_ylabel("Cells (% of donor pancreas annotations)", fontsize=9, color=TEXT)
+        _style_axis(ax)
+
+    fig.suptitle("Islet endocrine-cell annotations by disease status",
+                 fontsize=14, fontweight="bold", color="#1d3039", x=0.075, ha="left", y=.97)
+    fig.legend(handles=legend_handles(), loc="upper center", bbox_to_anchor=(0.52, .895),
+               ncol=3, frameon=False, fontsize=8, handletextpad=0.5, columnspacing=1.2)
+    fig.text(0.075, 0.035,
+             f"Each point is one donor. Percentages use all unique {tool}-annotated cells in each full pancreas dataset; "
+             "they are not within-islet proportions. "
+             "Medians are descriptive; donor groups are small. Y-axis ranges differ by panel.",
+             fontsize=7.5, color=TEXT, wrap=True)
+    _save_figure(fig, output)
 
 
 def plot_by_age(rows: list[dict], output: Path, tool: str) -> None:
@@ -237,41 +266,40 @@ def plot_by_age(rows: list[dict], output: Path, tool: str) -> None:
     if not age_rows:
         raise ValueError("No matched donor records have numeric donor_age values.")
 
-    fig, axes = plt.subplots(1, 3, figsize=(15.2, 6.5))
-    for ax, cell_type in zip(axes, CELL_TYPES):
-        title = {"beta": "A  Beta", "alpha": "B  Alpha", "acinar": "C  Acinar"}[cell_type]
-        max_count = max(row[f"{cell_type}_count"] for row in age_rows)
+    fig = plt.figure(figsize=(10.5, 6.9))
+    grid = fig.add_gridspec(2, 6, left=.075, right=.99, top=.81, bottom=.15,
+                            wspace=.42, hspace=.55)
+    slots = [(0, 0, 2), (0, 2, 4), (0, 4, 6), (1, 1, 3), (1, 3, 5)]
+    axes = [fig.add_subplot(grid[row, start:end]) for row, start, end in slots]
+    for panel_index, (ax, cell_type) in enumerate(zip(axes, CELL_TYPES)):
         for group in ("healthy", "type ii diabetes mellitus"):
             points = [row for row in age_rows if row["disease"] == group]
             ages = [row["age_years"] for row in points]
-            values = [row[f"{cell_type}_count"] for row in points]
-            ax.scatter(ages, values, s=55, color=COLORS[group], edgecolors="none",
+            values = [row[f"{cell_type}_percent"] for row in points]
+            ax.scatter(ages, values, s=46, color=COLORS[group], marker=MARKERS[group],
+                       edgecolors="white", linewidth=0.65,
                        zorder=3, label=DISEASE_LABELS[group])
-            for row, age, value in zip(points, ages, values):
-                ax.annotate(row["donor_id"], (age, value), xytext=(5, 5),
-                            textcoords="offset points", fontsize=8,
-                            color=TEXT)
-        ax.set_title(title, loc="left", fontsize=13, fontweight="bold", color=DARK, pad=14)
-        ax.set_ylim(0, max_count * 1.18 if max_count else 1)
-        ax.set_xlabel("Donor age (years)", fontsize=11, color=TEXT)
-        ax.set_ylabel("Annotated cell count", fontsize=11, color=TEXT)
-        ax.grid(axis="y", color=GRID, linewidth=0.8)
-        ax.set_axisbelow(True)
-        ax.spines["top"].set_visible(False)
-        ax.spines["right"].set_visible(False)
-        ax.spines["left"].set_color("#aab8be")
-        ax.spines["bottom"].set_color("#aab8be")
-        ax.tick_params(colors=TEXT, labelsize=10, length=0, pad=7)
-    fig.suptitle("Pancreatic cell-type counts by donor age",
-                 fontsize=18, fontweight="bold", color="#1d3039", y=0.98)
-    fig.legend(handles=legend_handles()[:2], loc="upper center", bbox_to_anchor=(0.5, 0.91),
-               ncol=2, frameon=False, fontsize=11, handletextpad=0.6, columnspacing=1.8)
-    fig.text(0.105, 0.055,
-             f"Each point is one donor. Counts are raw {tool} annotations; dataset totals vary by donor.",
-             fontsize=10.5, color=TEXT)
-    fig.subplots_adjust(left=0.075, right=0.985, top=0.77, bottom=0.19, wspace=0.31)
-    fig.savefig(output, dpi=300, bbox_inches="tight", facecolor="white")
-    plt.close(fig)
+        ax.set_title(f"{chr(65 + panel_index)}  {CELL_TITLES[cell_type]}",
+                     loc="left", fontsize=10, fontweight="bold", color=DARK, pad=7)
+        ax.set_xlim(18, 60)
+        ax.set_xticks([20, 30, 40, 50, 60])
+        ymax, ystep = PANEL_LIMITS[cell_type]
+        # Keep zero-valued observations inside the plotting area rather than on the spine.
+        ax.set_ylim(-0.06 * ymax, ymax)
+        ax.set_yticks([i * ystep for i in range(round(ymax / ystep) + 1)])
+        ax.set_xlabel("Donor age (years)", fontsize=9, color=TEXT)
+        if panel_index in (0, 3):
+            ax.set_ylabel("Cells (% of donor pancreas annotations)", fontsize=9, color=TEXT)
+        _style_axis(ax)
+    fig.suptitle("Islet endocrine-cell annotations across donor age",
+                 fontsize=14, fontweight="bold", color="#1d3039", x=0.075, ha="left", y=.97)
+    fig.legend(handles=legend_handles()[:2], loc="upper center", bbox_to_anchor=(0.52, .895),
+               ncol=2, frameon=False, fontsize=8, handletextpad=0.5, columnspacing=1.2)
+    fig.text(0.075, 0.035,
+             f"Each point is one donor. Percentages use all unique {tool}-annotated cells in each full pancreas dataset; "
+             "they are not within-islet proportions. Age and disease status are imbalanced; no trends are fitted.",
+             fontsize=7.5, color=TEXT, wrap=True)
+    _save_figure(fig, output)
 
 
 def main() -> None:
