@@ -9007,46 +9007,6 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/liver-liver-lobule"
         }
     ],
-    "https://doi.org/10.1126/science.abl4290#GTEX-1HSMQ-5014-SM-GKSJI": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://doi.org/10.1126/science.abl4290#GTEX-15CHR-5014-SM-H5JDU": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://doi.org/10.1126/science.abl4290#GTEX-1I1GU-5006-SM-G8XQC": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://doi.org/10.1126/science.abl4290#GTEX-12BJ1-5007-SM-H8L6U": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://doi.org/10.1126/science.abl4290#GTEX-1HSMQ-5007-SM-GKSJG": [
         {
             "ct_iri": "CL:1000458",
@@ -9674,99 +9634,55 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c#H27876$pancreas": [
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000173",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000173",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c#H27772$kidney": [
@@ -9990,99 +9906,55 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c#H27948$pancreas": [
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c#H27870$kidney": [
@@ -10130,99 +10002,55 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c#H27870$pancreas": [
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000173",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0002275",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/edb893ee-4066-4128-9aec-5eb2b03f8287#Maynard_Bivona_2020_TH266$liver": [
@@ -12023,16 +11851,6 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/kidney-nephron"
         }
     ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-1HSMQ$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-1HSMQ$skin%20of%20leg": [
         {
             "ct_iri": "CL:1000458",
@@ -12049,36 +11867,6 @@
         {
             "ct_iri": "CL:0000115",
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/skin-dermal-papilla"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-15CHR$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-1I1GU$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-12BJ1$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/a3ffde6c-7ad2-498a-903c-d58e732f7470#GTEX-15EOM$skin%20of%20leg": [
@@ -12735,16 +12523,6 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/spleen-red-pulp"
         }
     ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor31$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor34$kidney": [
         {
             "ct_iri": "CL:4030009",
@@ -12918,91 +12696,51 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor44$pancreas": [
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000173",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor8$kidney": [
@@ -13100,99 +12838,55 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor9$pancreas": [
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor12$liver": [
@@ -13224,47 +12918,27 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor12$pancreas": [
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor15$kidney": [
@@ -13414,91 +13088,51 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor11$pancreas": [
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/38833785-fac5-48fd-944a-0f62a4c23ed1#Donor11$skin%20of%20body": [
@@ -15811,576 +15445,220 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/kidney-inner-medullary-collecting-duct"
         }
     ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D17$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D17$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D27$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D27$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D35$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#D35$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH283$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH327$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH340$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH389$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH511$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/4b54248f-2165-477c-a027-dd55082e8818#BPH556$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/6e8c5415-302c-492a-a5f9-f29c57ff18fb#D28$pancreas": [
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/6e8c5415-302c-492a-a5f9-f29c57ff18fb#D29$pancreas": [
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/6e8c5415-302c-492a-a5f9-f29c57ff18fb#D31$pancreas": [
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0002275",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000169",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/6e8c5415-302c-492a-a5f9-f29c57ff18fb#D30$pancreas": [
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0002275",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
+        },
+        {
+            "ct_iri": "CL:0000171",
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D17$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D17$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D27$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D27$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D35$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e2a4a67f-6a18-431a-ab9c-6e77dd31cc80#D35$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/981b0c87-76d0-4edf-b201-58c52b5cd2f0#human_kidney_donor_2$kidney": [
@@ -25307,16 +24585,6 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/liver-liver-lobule"
         }
     ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP14$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP14$skin%20of%20abdomen": [
         {
             "ct_iri": "CL:1000458",
@@ -25388,141 +24656,81 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP1$endocrine%20pancreas": [
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP1$exocrine%20pancreas": [
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP10$skin%20of%20abdomen": [
@@ -25591,16 +24799,6 @@
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/spleen-red-pulp"
         }
     ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP25$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP25$spleen": [
         {
             "ct_iri": "CL:0000037",
@@ -25629,16 +24827,6 @@
         {
             "ct_iri": "CL:0000037",
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/spleen-red-pulp"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP8$prostate%20gland": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP17$liver": [
@@ -25696,75 +24884,43 @@
     "https://api.cellxgene.cziscience.com/dp/v1/collections/e5f58829-1a66-40b5-a624-9046778e74f5#TSP9$exocrine%20pancreas": [
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000173",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000171",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002064",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas"
         },
         {
             "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0000169",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         },
         {
             "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
-        },
-        {
-            "ct_iri": "CL:0002275",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans"
+            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/b1a879f6-5638-48d3-8f64-f6592c1b1561#F45$kidney": [
@@ -27015,96 +26171,6 @@
         {
             "ct_iri": "CL:1000768",
             "ftu_purl": "https://purl.humanatlas.io/2d-ftu/kidney-nephron"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D17$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D17$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D27$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D27$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D35$peripheral%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#D35$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#BPH327$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#BPH340$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        }
-    ],
-    "https://api.cellxgene.cziscience.com/dp/v1/collections/fbc5881f-1ee3-4ffe-8095-35e15e1a08fc#BPH342$transition%20zone%20of%20prostate": [
-        {
-            "ct_iri": "CL:0002341",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
-        },
-        {
-            "ct_iri": "CL:0002340",
-            "ftu_purl": "https://purl.humanatlas.io/2d-ftu/prostate-prostate-glandular-acinus"
         }
     ],
     "https://api.cellxgene.cziscience.com/dp/v1/collections/13d1c580-4b17-4b2e-85c4-75b36917413f#F16$kidney": [

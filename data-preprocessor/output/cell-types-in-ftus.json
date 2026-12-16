@@ -258,28 +258,16 @@
     "organ_id_short": "UBERON:0002107",
     "organ_label": "Liver"
   },
-  "islet of Langerhans": {
-    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-islets-langerhans",
+  "endocrine pancreas": {
+    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas",
     "cts_in_2d_ftu": [
       {
         "ct_label": "type B pancreatic cell",
         "ct_iri": "CL:0000169"
       },
       {
-        "ct_label": "type B pancreatic cell",
-        "ct_iri": "CL:0000169"
-      },
-      {
         "ct_label": "pancreatic A cell",
         "ct_iri": "CL:0000171"
-      },
-      {
-        "ct_label": "pancreatic A cell",
-        "ct_iri": "CL:0000171"
-      },
-      {
-        "ct_label": "pancreatic D cell",
-        "ct_iri": "CL:0000173"
       },
       {
         "ct_label": "pancreatic D cell",
@@ -290,24 +278,8 @@
         "ct_iri": "CL:0000235"
       },
       {
-        "ct_label": "macrophage",
-        "ct_iri": "CL:0000235"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
         "ct_label": "capillary endothelial cell",
         "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "capillary endothelial cell",
-        "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "pancreatic PP cell",
-        "ct_iri": "CL:0002275"
       },
       {
         "ct_label": "pancreatic PP cell",
@@ -320,20 +292,8 @@
         "ct_iri": "CL:0000169"
       },
       {
-        "ct_label": "type B pancreatic cell",
-        "ct_iri": "CL:0000169"
-      },
-      {
         "ct_label": "pancreatic A cell",
         "ct_iri": "CL:0000171"
-      },
-      {
-        "ct_label": "pancreatic A cell",
-        "ct_iri": "CL:0000171"
-      },
-      {
-        "ct_label": "pancreatic D cell",
-        "ct_iri": "CL:0000173"
       },
       {
         "ct_label": "pancreatic D cell",
@@ -344,20 +304,8 @@
         "ct_iri": "CL:0000235"
       },
       {
-        "ct_label": "macrophage",
-        "ct_iri": "CL:0000235"
-      },
-      {
         "ct_label": "capillary endothelial cell",
         "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "capillary endothelial cell",
-        "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "pancreatic PP cell",
-        "ct_iri": "CL:0002275"
       },
       {
         "ct_label": "pancreatic PP cell",
@@ -370,14 +318,6 @@
         "ct_iri": "CL:0000169"
       },
       {
-        "ct_label": "type B pancreatic cell",
-        "ct_iri": "CL:0000169"
-      },
-      {
-        "ct_label": "pancreatic A cell",
-        "ct_iri": "CL:0000171"
-      },
-      {
         "ct_label": "pancreatic A cell",
         "ct_iri": "CL:0000171"
       },
@@ -386,20 +326,8 @@
         "ct_iri": "CL:0000173"
       },
       {
-        "ct_label": "pancreatic D cell",
-        "ct_iri": "CL:0000173"
-      },
-      {
         "ct_label": "capillary endothelial cell",
         "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "capillary endothelial cell",
-        "ct_iri": "CL:0002144"
-      },
-      {
-        "ct_label": "pancreatic PP cell",
-        "ct_iri": "CL:0002275"
       },
       {
         "ct_label": "pancreatic PP cell",
@@ -409,8 +337,8 @@
     "organ_id_short": "UBERON:0001264",
     "organ_label": "Pancreas"
   },
-  "pancreatic acinus": {
-    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-pancreatic-acinus",
+  "exocrine pancreas": {
+    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas",
     "cts_in_2d_ftu": [
       {
         "ct_label": "pancreatic acinar cell",
@@ -441,6 +369,10 @@
       {
         "ct_label": "pancreatic goblet cell",
         "ct_iri": "CL:1000322"
+      },
+      {
+        "ct_label": "epithelial cell of exocrine pancreas",
+        "ct_iri": "CL:1001433"
       }
     ],
     "cts_exclusive": [
@@ -457,28 +389,6 @@
         "ct_iri": "CL:1000322"
       }
     ],
-    "organ_id_short": "UBERON:0001264",
-    "organ_label": "Pancreas"
-  },
-  "intercalated duct of pancreas": {
-    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/pancreas-intercalated-duct",
-    "cts_in_2d_ftu": [
-      {
-        "ct_label": "pancreatic centro-acinar cell",
-        "ct_iri": "CL:0002080"
-      },
-      {
-        "ct_label": "epithelial cell of exocrine pancreas",
-        "ct_iri": "CL:1001433"
-      }
-    ],
-    "cts_in_asctb": [
-      {
-        "ct_label": "epithelial cell of exocrine pancreas",
-        "ct_iri": "CL:1001433"
-      }
-    ],
-    "cts_exclusive": [],
     "organ_id_short": "UBERON:0001264",
     "organ_label": "Pancreas"
   },
@@ -515,6 +425,10 @@
       },
       {
         "ct_label": "enterocyte",
+        "ct_iri": "CL:0000584"
+      },
+      {
+        "ct_label": "mature enterocyte",
         "ct_iri": "CL:0000584"
       },
       {
@@ -577,6 +491,10 @@
       },
       {
         "ct_label": "enterocyte",
+        "ct_iri": "CL:0000584"
+      },
+      {
+        "ct_label": "mature enterocyte",
         "ct_iri": "CL:0000584"
       },
       {
@@ -620,6 +538,10 @@
   "renal corpuscle": {
     "ftu_purl": "https://purl.humanatlas.io/2d-ftu/kidney-renal-corpuscle",
     "cts_in_2d_ftu": [
+      {
+        "ct_label": "juxtaglomerular granular cell",
+        "ct_iri": "CL:0000648"
+      },
       {
         "ct_label": "kidney granular cell",
         "ct_iri": "CL:0000648"
@@ -1000,6 +922,10 @@
         "ct_iri": "CL:0019032"
       },
       {
+        "ct_label": "mature intestinal tuft cell",
+        "ct_iri": "CL:0019032"
+      },
+      {
         "ct_label": "large intestine crypt goblet cell",
         "ct_iri": "CL:1000321"
       }
@@ -1019,6 +945,10 @@
       },
       {
         "ct_label": "intestinal tuft cell",
+        "ct_iri": "CL:0019032"
+      },
+      {
+        "ct_label": "mature intestinal tuft cell",
         "ct_iri": "CL:0019032"
       },
       {
@@ -1142,162 +1072,7 @@
     "organ_id_short": "UBERON:0002048",
     "organ_label": "lung"
   },
-  "submandibular gland": {
-    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/mouth-submandibular-gland",
-    "cts_in_2d_ftu": [
-      {
-        "ct_label": "mast cell",
-        "ct_iri": "CL:0000097"
-      },
-      {
-        "ct_label": "endothelial cell",
-        "ct_iri": "CL:0000115"
-      },
-      {
-        "ct_label": "myoepithelial cell",
-        "ct_iri": "CL:0000185"
-      },
-      {
-        "ct_label": "smooth muscle cell",
-        "ct_iri": "CL:0000192"
-      },
-      {
-        "ct_label": "macrophage",
-        "ct_iri": "CL:0000235"
-      },
-      {
-        "ct_label": "dendritic cell",
-        "ct_iri": "CL:0000451"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
-        "ct_label": "helper T cell",
-        "ct_iri": "CL:0000912"
-      },
-      {
-        "ct_label": "IgA plasma cell",
-        "ct_iri": "CL:0000987"
-      },
-      {
-        "ct_label": "tuft cell",
-        "ct_iri": "CL:0002204"
-      },
-      {
-        "ct_label": "ionocyte",
-        "ct_iri": "CL:0005006"
-      },
-      {
-        "ct_label": "intercalated cell of salivary gland",
-        "ct_iri": "CL:4052048"
-      },
-      {
-        "ct_label": "striated cell of salivary gland",
-        "ct_iri": "CL:4052049"
-      },
-      {
-        "ct_label": "seromucous acinar cell of salivary gland",
-        "ct_iri": "CL:4052067"
-      }
-    ],
-    "cts_in_asctb": [
-      {
-        "ct_label": "mast cell",
-        "ct_iri": "CL:0000097"
-      },
-      {
-        "ct_label": "endothelial cell",
-        "ct_iri": "CL:0000115"
-      },
-      {
-        "ct_label": "smooth muscle cell",
-        "ct_iri": "CL:0000192"
-      },
-      {
-        "ct_label": "macrophage",
-        "ct_iri": "CL:0000235"
-      },
-      {
-        "ct_label": "dendritic cell",
-        "ct_iri": "CL:0000451"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
-        "ct_label": "helper T cell",
-        "ct_iri": "CL:0000912"
-      },
-      {
-        "ct_label": "IgA plasma cell",
-        "ct_iri": "CL:0000987"
-      },
-      {
-        "ct_label": "intercalated cell of salivary gland",
-        "ct_iri": "CL:4052048"
-      },
-      {
-        "ct_label": "striated cell of salivary gland",
-        "ct_iri": "CL:4052049"
-      },
-      {
-        "ct_label": "seromucous acinar cell of salivary gland",
-        "ct_iri": "CL:4052067"
-      }
-    ],
-    "cts_exclusive": [
-      {
-        "ct_label": "mast cell",
-        "ct_iri": "CL:0000097"
-      },
-      {
-        "ct_label": "endothelial cell",
-        "ct_iri": "CL:0000115"
-      },
-      {
-        "ct_label": "smooth muscle cell",
-        "ct_iri": "CL:0000192"
-      },
-      {
-        "ct_label": "macrophage",
-        "ct_iri": "CL:0000235"
-      },
-      {
-        "ct_label": "dendritic cell",
-        "ct_iri": "CL:0000451"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
-        "ct_label": "helper T cell",
-        "ct_iri": "CL:0000912"
-      },
-      {
-        "ct_label": "IgA plasma cell",
-        "ct_iri": "CL:0000987"
-      },
-      {
-        "ct_label": "intercalated cell of salivary gland",
-        "ct_iri": "CL:4052048"
-      },
-      {
-        "ct_label": "striated cell of salivary gland",
-        "ct_iri": "CL:4052049"
-      },
-      {
-        "ct_label": "seromucous acinar cell of salivary gland",
-        "ct_iri": "CL:4052067"
-      }
-    ],
-    "organ_id_short": "UBERON:0000165",
-    "organ_label": "mouth"
-  },
-  "parotid gland": {
+  "parotid gland ducto-acinar unit": {
     "ftu_purl": "https://purl.humanatlas.io/2d-ftu/mouth-parotid-gland",
     "cts_in_2d_ftu": [
       {
@@ -1464,7 +1239,7 @@
     "organ_id_short": "UBERON:0000165",
     "organ_label": "mouth"
   },
-  "sublingual gland": {
+  "sublingual gland ducto-acinar unit": {
     "ftu_purl": "https://purl.humanatlas.io/2d-ftu/mouth-sublingual-gland",
     "cts_in_2d_ftu": [
       {
@@ -1603,6 +1378,400 @@
     "organ_id_short": "UBERON:0000165",
     "organ_label": "mouth"
   },
+  "submandibular gland ducto-acinar unit": {
+    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/mouth-submandibular-gland",
+    "cts_in_2d_ftu": [
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "myoepithelial cell",
+        "ct_iri": "CL:0000185"
+      },
+      {
+        "ct_label": "smooth muscle cell",
+        "ct_iri": "CL:0000192"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "pericyte",
+        "ct_iri": "CL:0000669"
+      },
+      {
+        "ct_label": "helper T cell",
+        "ct_iri": "CL:0000912"
+      },
+      {
+        "ct_label": "IgA plasma cell",
+        "ct_iri": "CL:0000987"
+      },
+      {
+        "ct_label": "tuft cell",
+        "ct_iri": "CL:0002204"
+      },
+      {
+        "ct_label": "ionocyte",
+        "ct_iri": "CL:0005006"
+      },
+      {
+        "ct_label": "intercalated cell of salivary gland",
+        "ct_iri": "CL:4052048"
+      },
+      {
+        "ct_label": "striated cell of salivary gland",
+        "ct_iri": "CL:4052049"
+      },
+      {
+        "ct_label": "seromucous acinar cell of salivary gland",
+        "ct_iri": "CL:4052067"
+      }
+    ],
+    "cts_in_asctb": [
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "smooth muscle cell",
+        "ct_iri": "CL:0000192"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "pericyte",
+        "ct_iri": "CL:0000669"
+      },
+      {
+        "ct_label": "helper T cell",
+        "ct_iri": "CL:0000912"
+      },
+      {
+        "ct_label": "IgA plasma cell",
+        "ct_iri": "CL:0000987"
+      },
+      {
+        "ct_label": "intercalated cell of salivary gland",
+        "ct_iri": "CL:4052048"
+      },
+      {
+        "ct_label": "striated cell of salivary gland",
+        "ct_iri": "CL:4052049"
+      },
+      {
+        "ct_label": "seromucous acinar cell of salivary gland",
+        "ct_iri": "CL:4052067"
+      }
+    ],
+    "cts_exclusive": [
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "smooth muscle cell",
+        "ct_iri": "CL:0000192"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "pericyte",
+        "ct_iri": "CL:0000669"
+      },
+      {
+        "ct_label": "helper T cell",
+        "ct_iri": "CL:0000912"
+      },
+      {
+        "ct_label": "IgA plasma cell",
+        "ct_iri": "CL:0000987"
+      },
+      {
+        "ct_label": "intercalated cell of salivary gland",
+        "ct_iri": "CL:4052048"
+      },
+      {
+        "ct_label": "striated cell of salivary gland",
+        "ct_iri": "CL:4052049"
+      },
+      {
+        "ct_label": "seromucous acinar cell of salivary gland",
+        "ct_iri": "CL:4052067"
+      }
+    ],
+    "organ_id_short": "UBERON:0000165",
+    "organ_label": "mouth"
+  },
+  "dentogingival junction": {
+    "ftu_purl": "https://purl.humanatlas.io/2d-ftu/mouth-gingival-attachment",
+    "cts_in_2d_ftu": [
+      {
+        "ct_label": "fibroblast",
+        "ct_iri": "CL:0000057"
+      },
+      {
+        "ct_label": "T cell",
+        "ct_iri": "CL:0000084"
+      },
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "melanocyte",
+        "ct_iri": "CL:0000148"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "B cell",
+        "ct_iri": "CL:0000236"
+      },
+      {
+        "ct_label": "Merkel cell",
+        "ct_iri": "CL:0000242"
+      },
+      {
+        "ct_label": "keratinocyte",
+        "ct_iri": "CL:0000312"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "Langerhans cell",
+        "ct_iri": "CL:0000453"
+      },
+      {
+        "ct_label": "natural killer cell",
+        "ct_iri": "CL:0000623"
+      },
+      {
+        "ct_label": "neutrophil",
+        "ct_iri": "CL:0000775"
+      },
+      {
+        "ct_label": "plasma cell",
+        "ct_iri": "CL:0000786"
+      },
+      {
+        "ct_label": "regulatory T cell",
+        "ct_iri": "CL:0000815"
+      },
+      {
+        "ct_label": "innate lymphoid cell",
+        "ct_iri": "CL:0001065"
+      },
+      {
+        "ct_label": "endothelial cell of lymphatic vessel",
+        "ct_iri": "CL:0002138"
+      },
+      {
+        "ct_label": "gingival epithelial cell",
+        "ct_iri": "CL:0002621"
+      },
+      {
+        "ct_label": "junctional epithelial cell",
+        "ct_iri": "CL:0020062"
+      }
+    ],
+    "cts_in_asctb": [
+      {
+        "ct_label": "fibroblast",
+        "ct_iri": "CL:0000057"
+      },
+      {
+        "ct_label": "T cell",
+        "ct_iri": "CL:0000084"
+      },
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "melanocyte",
+        "ct_iri": "CL:0000148"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "B cell",
+        "ct_iri": "CL:0000236"
+      },
+      {
+        "ct_label": "Merkel cell",
+        "ct_iri": "CL:0000242"
+      },
+      {
+        "ct_label": "keratinocyte",
+        "ct_iri": "CL:0000312"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "Langerhans cell",
+        "ct_iri": "CL:0000453"
+      },
+      {
+        "ct_label": "natural killer cell",
+        "ct_iri": "CL:0000623"
+      },
+      {
+        "ct_label": "neutrophil",
+        "ct_iri": "CL:0000775"
+      },
+      {
+        "ct_label": "plasma cell",
+        "ct_iri": "CL:0000786"
+      },
+      {
+        "ct_label": "regulatory T cell",
+        "ct_iri": "CL:0000815"
+      },
+      {
+        "ct_label": "innate lymphoid cell",
+        "ct_iri": "CL:0001065"
+      },
+      {
+        "ct_label": "endothelial cell of lymphatic vessel",
+        "ct_iri": "CL:0002138"
+      },
+      {
+        "ct_label": "gingival epithelial cell",
+        "ct_iri": "CL:0002621"
+      },
+      {
+        "ct_label": "junctional epithelial cell",
+        "ct_iri": "CL:0020062"
+      }
+    ],
+    "cts_exclusive": [
+      {
+        "ct_label": "fibroblast",
+        "ct_iri": "CL:0000057"
+      },
+      {
+        "ct_label": "T cell",
+        "ct_iri": "CL:0000084"
+      },
+      {
+        "ct_label": "mast cell",
+        "ct_iri": "CL:0000097"
+      },
+      {
+        "ct_label": "endothelial cell",
+        "ct_iri": "CL:0000115"
+      },
+      {
+        "ct_label": "melanocyte",
+        "ct_iri": "CL:0000148"
+      },
+      {
+        "ct_label": "macrophage",
+        "ct_iri": "CL:0000235"
+      },
+      {
+        "ct_label": "B cell",
+        "ct_iri": "CL:0000236"
+      },
+      {
+        "ct_label": "Merkel cell",
+        "ct_iri": "CL:0000242"
+      },
+      {
+        "ct_label": "keratinocyte",
+        "ct_iri": "CL:0000312"
+      },
+      {
+        "ct_label": "dendritic cell",
+        "ct_iri": "CL:0000451"
+      },
+      {
+        "ct_label": "Langerhans cell",
+        "ct_iri": "CL:0000453"
+      },
+      {
+        "ct_label": "natural killer cell",
+        "ct_iri": "CL:0000623"
+      },
+      {
+        "ct_label": "neutrophil",
+        "ct_iri": "CL:0000775"
+      },
+      {
+        "ct_label": "plasma cell",
+        "ct_iri": "CL:0000786"
+      },
+      {
+        "ct_label": "regulatory T cell",
+        "ct_iri": "CL:0000815"
+      },
+      {
+        "ct_label": "innate lymphoid cell",
+        "ct_iri": "CL:0001065"
+      },
+      {
+        "ct_label": "endothelial cell of lymphatic vessel",
+        "ct_iri": "CL:0002138"
+      },
+      {
+        "ct_label": "gingival epithelial cell",
+        "ct_iri": "CL:0002621"
+      },
+      {
+        "ct_label": "junctional epithelial cell",
+        "ct_iri": "CL:0020062"
+      }
+    ],
+    "organ_id_short": "UBERON:0000165",
+    "organ_label": "mouth"
+  },
   "chorionic terminal villus": {
     "ftu_purl": "https://purl.humanatlas.io/2d-ftu/placenta-chorionic-terminal-villus",
     "cts_in_2d_ftu": [
@@ -1726,66 +1895,8 @@
         "ct_iri": "CL:2000059"
       }
     ],
-    "cts_in_asctb": [
-      {
-        "ct_label": "vascular associated smooth muscle cell",
-        "ct_iri": "CL:0000359"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
-        "ct_label": "luminal cell of prostate epithelium",
-        "ct_iri": "CL:0002340"
-      },
-      {
-        "ct_label": "basal cell of prostate epithelium",
-        "ct_iri": "CL:0002341"
-      },
-      {
-        "ct_label": "fibroblast of connective tissue of prostate",
-        "ct_iri": "CL:1000299"
-      },
-      {
-        "ct_label": "fibroblast of subepithelial connective tissue of prostatic gland",
-        "ct_iri": "CL:1000301"
-      },
-      {
-        "ct_label": "smooth muscle cell of prostate",
-        "ct_iri": "CL:1000487"
-      }
-    ],
-    "cts_exclusive": [
-      {
-        "ct_label": "vascular associated smooth muscle cell",
-        "ct_iri": "CL:0000359"
-      },
-      {
-        "ct_label": "pericyte",
-        "ct_iri": "CL:0000669"
-      },
-      {
-        "ct_label": "luminal cell of prostate epithelium",
-        "ct_iri": "CL:0002340"
-      },
-      {
-        "ct_label": "basal cell of prostate epithelium",
-        "ct_iri": "CL:0002341"
-      },
-      {
-        "ct_label": "fibroblast of connective tissue of prostate",
-        "ct_iri": "CL:1000299"
-      },
-      {
-        "ct_label": "fibroblast of subepithelial connective tissue of prostatic gland",
-        "ct_iri": "CL:1000301"
-      },
-      {
-        "ct_label": "smooth muscle cell of prostate",
-        "ct_iri": "CL:1000487"
-      }
-    ],
+    "cts_in_asctb": [],
+    "cts_exclusive": [],
     "organ_id_short": "UBERON:0002367",
     "organ_label": "prostate gland"
   },
