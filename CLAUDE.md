@@ -27,6 +27,14 @@ To run a single stage instead of the whole pipeline, activate the venv and run o
 
 There is no lint/test suite in this repo currently.
 
+### Testing pipeline output in the FTU Explorer
+
+To check the generated JSON-LD visually, start the VS Code Live Server extension (`.vscode/settings.json` sets port 5501 and mounts `docs/` at `/hra-ftu-explorer-supporting-information`) and open an FTU, e.g. the endocrine pancreas:
+
+http://127.0.0.1:5501/hra-ftu-explorer-supporting-information/iftu-testing/ftu?id=https:%2F%2Fpurl.humanatlas.io%2F2d-ftu%2Fpancreas-endocrine-pancreas
+
+The page (`docs/iftu-testing/index.html`) loads `ftu-datasets.jsonld` and `ftu-cell-summaries.jsonld` from `docs/iftu-testing/assets/`. Change the `id` query parameter to test another FTU. `/ftu` is a client-side route, not a file; if opening it directly gives a 404, load `/hra-ftu-explorer-supporting-information/iftu-testing/` first and navigate to the FTU from there.
+
 ## Architecture
 
 ### `shared_common.py` — repo root, shared by both `data-preprocessor/` and `analysis/general-analysis/`
